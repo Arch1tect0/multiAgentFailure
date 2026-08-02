@@ -1,8 +1,8 @@
 # Interview stories
 
-Six short writeups, one per guardrail, in architecture order. Text for Students 1, 2, 3, 5, and 6 matches that folder’s `METRICS.md` interview section. Student 4 did not ship a `METRICS.md` interview paragraph, so the Validator section is written from the proven Validator edge cases in `student_4_cascade/`.
 
-# Intro:
+
+## Intro:
 AI agents are powerful but unpredictable. Instead of trusting prompts, we built code-level guardrails that enforce safety – capping loops at 5 rounds, whitelisting only approved tools, validating all data against a shared schema, and scrubbing logs before they hit observability platforms. Results: 96% token reduction in loop scenarios, zero rogue tool executions, and guaranteed graph termination.
 
 ## 1. Coordinator (Nadia) – Infinite Graph Loops
