@@ -34,7 +34,7 @@ His Fix: Built an allowlist middleware – unknown tools reject before param ins
 
 Result: Zero rogue tool executions – only approved actions pass through.
 
-## 4. Tracing/Privacy + Context/Token (Shaw – Me) – Data Privacy Leaks & Context Explosion
+## 4. Tracing/Privacy + Context/Token (Shaw) – Data Privacy Leaks & Context Explosion
 I owned the two global cross-cutting layers – not tied to any single worker.
 
 Data Privacy Leak (Tracing)
